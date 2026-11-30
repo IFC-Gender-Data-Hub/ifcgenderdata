@@ -269,6 +269,18 @@ body {
 /* MOBILE */
 @media screen and (max-width: 768px) {
 
+ .key-insight {
+ *padding: 14px 16px;
+ }
+
+ .key-insi*ht p*{
+  font-size: 15px;
+ }
+
+ .chart-n*te p {
+* font-size: 11.*px;
+ } 
+ 
     .story-container {
         width: calc(100% - 20px);
         margin: 10px auto 30px;
