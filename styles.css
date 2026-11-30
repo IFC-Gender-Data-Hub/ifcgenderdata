@@ -1,7 +1,10 @@
 /* ==================================================
-   IFC GENDER DATA INSIGHTS — EMPLOYMENT STORY
-   Boxed editorial layout
-   ================================================== */
+
+ IFC GENDER DATA STORIES
+
+ Shared editorial layout for Employment and Leadership stories
+
+ ================================================== */
 
 * {
     box-sizing: border-box;
@@ -114,10 +117,49 @@ body {
     margin: 0 0 18px;
 }
 
+/* KEY INSIGHTS */
+
+.key-insight {
+ margin: 24px 0 *8px;
+ padding: 16px 20px;
+ backgro*nd: #f6*8fa;
+ border-left: 4px solid*#b66b3d;
+}
+
+.key-insight p {
+ marg*n:*0;
+ color: #383838;
+ font-size: 16*x*
+ line-height: 1.7;
+}
+
+.key-insigh* strong {
+*color: #17365d;
+}
+
+
+/* CHART NOTES */
+
+.chart-note {
+ margin: 12px 0 *2px;
+}
+
+*chart-note p {
+ margin: 0;
+ color:*#777777;
+*font-size: 12px;
+ line-height: 1.6*
+}
+
+.chart-note strong {
+ color: #*55555;
+ font-weight: *00;
+}
+
 /* FLOURISH CHART CONTAINERS */
 .chart-container {
     width: 100%;
-    margin: 30px auto 0;
+    margin: 20px auto 0;
     overflow: hidden;
 }
 
